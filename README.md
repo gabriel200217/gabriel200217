@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gabriel200217/gabriel200217/output/header.svg" width="850" alt="Gabriel Chacon — Backend &amp; DevOps · APIs, CI/CD &amp; Rust" />
+  <img src="https://raw.githubusercontent.com/gabriel200217/gabriel200217/output/header.svg" width="850" alt="Gabriel Chacon — Backend, DevOps &amp; FDE · APIs, CI/CD" />
 </p>
 
 <p align="center">

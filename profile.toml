@@ -1,6 +1,6 @@
 user = "gabriel200217"
 name = "Gabriel Chacon"
-tagline = "Backend & DevOps · APIs, CI/CD & Rust"
+tagline = "Backend, DevOps & FDE · APIs, CI/CD"
 command = "cargo run --release"
 exclude_languages = ["HTML", "CSS"]
 top_languages = 5
