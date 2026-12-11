@@ -3,6 +3,7 @@
 pub mod gear;
 pub mod grid;
 pub mod header;
+pub mod stats;
 
 pub const WIDTH: u32 = 850;
 
