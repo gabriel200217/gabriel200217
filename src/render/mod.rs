@@ -1,6 +1,7 @@
 //! Shared palette and SVG helpers. Every image is a dark card 850 px wide.
 
 pub mod gear;
+pub mod grid;
 
 pub const WIDTH: u32 = 850;
 
