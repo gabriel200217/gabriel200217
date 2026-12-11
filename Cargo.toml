@@ -1,0 +1,17 @@
+[package]
+name = "rustgear"
+version = "0.1.0"
+edition = "2024"
+description = "Draws the animated SVGs of my GitHub profile"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+chrono = { version = "0.4.46", default-features = false, features = ["std", "serde"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+toml = "1.2.3"
+ureq = { version = "3.6.0", features = ["json"] }
+
+[dev-dependencies]
+roxmltree = "0.21.2"
