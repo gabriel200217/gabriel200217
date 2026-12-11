@@ -16,9 +16,8 @@ pub const FLASH: &str = "#ffd2a8";
 pub const TEXT: &str = "#f2e8e1";
 pub const MUTED: &str = "#a8998f";
 pub const ACCENT: &str = "#f46623";
-pub const GEAR_BODY: &str = "#d8d2cc";
-pub const GEAR_EDGE: &str = "#8a817a";
-pub const GEAR_HUB: &str = "#f46623";
+/// The gear is a hollow outline in the accent color.
+pub const GEAR: &str = ACCENT;
 pub const OTHER: &str = "#3a322d";
 
 pub const SANS: &str = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";

@@ -2,13 +2,16 @@
 
 use std::f64::consts::{FRAC_PI_2, TAU};
 
-use super::{GEAR_BODY, GEAR_EDGE, GEAR_HUB};
+use super::GEAR;
 
 pub const TEETH: usize = 12;
 /// Root (valley) radius as a fraction of the outer radius.
 pub const ROOT: f64 = 0.79;
-/// Hub radius as a fraction of the outer radius.
-pub const HUB: f64 = 0.3;
+/// Axle ring radius as a fraction of the outer radius.
+pub const AXLE: f64 = 0.3;
+/// Stroke width as a fraction of the outer radius; thick enough that the
+/// small hollow gear on the grid stays visible.
+pub const STROKE: f64 = 0.12;
 
 fn polar(cx: f64, cy: f64, r: f64, angle: f64) -> (f64, f64) {
     (cx + r * angle.cos(), cy + r * angle.sin())
@@ -47,13 +50,14 @@ pub fn gear_path(cx: f64, cy: f64, r: f64) -> String {
     d
 }
 
-/// The whole gear (body + hub) as SVG elements.
+/// The whole gear as SVG elements: a hollow orange outline of the teeth
+/// plus an axle ring, nothing filled.
 pub fn gear_svg(cx: f64, cy: f64, r: f64) -> String {
+    let stroke = format!("fill=\"none\" stroke=\"{GEAR}\" stroke-width=\"{:.2}\"", r * STROKE);
     format!(
-        "<path d=\"{d}\" fill=\"{GEAR_BODY}\" stroke=\"{GEAR_EDGE}\" stroke-width=\"{sw:.2}\"/><circle cx=\"{cx:.2}\" cy=\"{cy:.2}\" r=\"{hr:.2}\" fill=\"{GEAR_HUB}\"/>",
+        "<path d=\"{d}\" {stroke} stroke-linejoin=\"round\"/><circle cx=\"{cx:.2}\" cy=\"{cy:.2}\" r=\"{ar:.2}\" {stroke}/>",
         d = gear_path(cx, cy, r),
-        sw = r * 0.06,
-        hr = r * HUB,
+        ar = r * AXLE,
     )
 }
 
@@ -93,9 +97,11 @@ mod tests {
     }
 
     #[test]
-    fn svg_has_body_and_hub() {
+    fn svg_is_a_hollow_orange_outline_with_an_axle_ring() {
         let svg = gear_svg(5.0, 5.0, 10.0);
-        assert!(svg.contains("fill=\"#d8d2cc\""));
-        assert!(svg.contains("r=\"3.00\" fill=\"#f46623\""));
+        // teeth outline + axle ring, both unfilled and stroked orange
+        assert_eq!(svg.matches("fill=\"none\" stroke=\"#f46623\" stroke-width=\"1.20\"").count(), 2);
+        assert!(svg.contains("<circle cx=\"5.00\" cy=\"5.00\" r=\"3.00\""));
+        assert!(!svg.contains("fill=\"#"), "nothing may be filled: {svg}");
     }
 }
