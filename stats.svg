@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="200" viewBox="0 0 850 200" role="img" aria-label="GitHub stats: contributions, streaks and top languages">
+<style>.fd{animation:show 600ms ease-out both}@keyframes show{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="849" height="199" rx="10" fill="#14110f" stroke="#2a2420"/>
+<g class="fd">
+<text x="40" y="70" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">927</text>
+<text x="40" y="92" fill="#a8998f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">contributions in the last year</text>
+<text x="320" y="70" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">6 days</text>
+<text x="320" y="92" fill="#a8998f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">current streak</text>
+<text x="600" y="70" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">6 days</text>
+<text x="600" y="92" fill="#a8998f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">longest streak</text>
+<clipPath id="bar"><rect x="40" y="130" width="770" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="40.00" y="130" width="305.71" height="10" fill="#f1e05a"/><rect x="345.71" y="130" width="162.05" height="10" fill="#4F5D95"/><rect x="507.76" y="130" width="155.17" height="10" fill="#dea584"/><rect x="662.93" y="130" width="113.21" height="10" fill="#3178c6"/><rect x="776.14" y="130" width="24.96" height="10" fill="#3572A5"/><rect x="801.10" y="130" width="8.90" height="10" fill="#3a322d"/></g>
+<circle cx="44" cy="161" r="4" fill="#f1e05a"/><text x="52" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">JavaScript <tspan fill="#a8998f">39.7%</tspan></text>
+<circle cx="186" cy="161" r="4" fill="#4F5D95"/><text x="194" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">PHP <tspan fill="#a8998f">21.0%</tspan></text>
+<circle cx="279" cy="161" r="4" fill="#dea584"/><text x="287" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Rust <tspan fill="#a8998f">20.2%</tspan></text>
+<circle cx="379" cy="161" r="4" fill="#3178c6"/><text x="387" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">TypeScript <tspan fill="#a8998f">14.7%</tspan></text>
+<circle cx="521" cy="161" r="4" fill="#3572A5"/><text x="529" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Python <tspan fill="#a8998f">3.2%</tspan></text>
+<circle cx="628" cy="161" r="4" fill="#3a322d"/><text x="636" y="165" fill="#f2e8e1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Other <tspan fill="#a8998f">1.2%</tspan></text>
+</g>
+</svg>
